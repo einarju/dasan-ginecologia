@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DASAN Sanidad S.L. — Clínica de Ginecología y Obstetricia en Madrid. Especialistas en salud de la mujer, embarazo, ecografía y más. Calle Fuencarral 104, Madrid." />
+  <meta name="keywords" content="ginecología Madrid, obstetricia Madrid, DASAN Sanidad, Fuencarral, clínica mujer Madrid, embarazo Madrid" />
+  <meta name="author" content="DASAN Sanidad S.L." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="DASAN Sanidad — Ginecología Madrid" />
+  <meta property="og:description" content="Especialistas en salud de la mujer en el corazón de Madrid. Más de 25 años de experiencia." />
+  <meta property="og:type" content="website" />
+
+  <title>DASAN Sanidad — Ginecología & Obstetricia Madrid</title>
+
+  <!-- Favicon inline SVG -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%238B4A5C'/><text y='.9em' x='50%' text-anchor='middle' font-size='55' dy='0.15em' fill='white'>♀</text></svg>" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- ======================== NAVBAR ======================== -->
+<nav id="navbar" aria-label="Navegación principal">
+  <div class="container nav-inner">
+
+    <!-- Logo -->
+    <a href="#hero" class="nav-logo" aria-label="DASAN Sanidad – inicio">
+      <span class="nav-logo-main">DASAN Sanidad</span>
+      <span class="nav-logo-sub">Ginecología · Madrid</span>
+    </a>
+
+    <!-- Desktop links -->
+    <ul class="nav-links" role="list">
+      <li><a href="#sobre">Nosotras</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#porque">Por qué Elegirnos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+      <li><a href="tel:+34915363507" class="nav-cta">📞 Pedir Cita</a></li>
+    </ul>
+
+    <!-- Burger (mobile only) -->
+    <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile overlay -->
+<div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+<!-- Mobile nav panel -->
+<nav class="nav-panel" id="navPanel" aria-label="Menú móvil" aria-hidden="true">
+  <a href="#sobre" class="panel-link">Nosotras</a>
+  <a href="#servicios" class="panel-link">Servicios</a>
+  <a href="#porque" class="panel-link">Por qué Elegirnos</a>
+  <a href="#contacto" class="panel-link">Contacto</a>
+  <a href="tel:+34915363507" class="panel-cta panel-link">📞 Pedir Cita</a>
+</nav>
+
+
+<!-- ======================== HERO ======================== -->
+<section id="hero" aria-label="Bienvenida">
+  <div class="container">
+    <div class="hero-content">
+
+      <div class="hero-badge">
+        <span>Ginecología · Obstetricia · Madrid</span>
+      </div>
+
+      <h1 class="hero-title">
+        Tu salud,<br/>
+        <em>nuestra vocación</em>
+      </h1>
+
+      <p class="hero-subtitle">
+        Especialistas en salud de la mujer desde 1999. Atención personalizada,
+        tecnología avanzada y el calor humano que mereces en cada etapa de tu vida.
+      </p>
+
+      <div class="hero-actions">
+        <a href="tel:+34915363507" class="btn btn-primary">
+          📅 Pedir Cita
+        </a>
+        <a href="#servicios" class="btn btn-outline">
+          Ver Servicios
+        </a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Decorative shape -->
+  <div class="hero-deco" aria-hidden="true">
+    <div class="hero-deco-inner">
+      <!-- Elegant medical cross SVG -->
+      <svg class="hero-deco-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="95" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.6"/>
+        <circle cx="100" cy="100" r="68" fill="none" stroke="currentColor" stroke-width="0.8" opacity="0.4"/>
+        <!-- Female symbol -->
+        <circle cx="100" cy="82" r="30" fill="none" stroke="currentColor" stroke-width="2.5"/>
+        <line x1="100" y1="112" x2="100" y2="148" stroke="currentColor" stroke-width="2.5"/>
+        <line x1="84" y1="134" x2="116" y2="134" stroke="currentColor" stroke-width="2.5"/>
+        <!-- Small flowers -->
+        <circle cx="40" cy="40" r="6" fill="currentColor" opacity="0.3"/>
+        <circle cx="160" cy="40" r="4" fill="currentColor" opacity="0.2"/>
+        <circle cx="40" cy="160" r="4" fill="currentColor" opacity="0.2"/>
+        <circle cx="160" cy="160" r="6" fill="currentColor" opacity="0.3"/>
+      </svg>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">Explorar</div>
+</section>
+
+
+<!-- ======================== SOBRE NOSOTROS ======================== -->
+<section id="sobre" aria-label="Sobre nosotros">
+  <div class="container">
+    <div class="sobre-grid">
+
+      <!-- Image / visual -->
+      <div class="sobre-image-wrap">
+        <div class="sobre-image-main" aria-hidden="true">
+          <!-- SVG doctor illustration -->
+          <svg class="sobre-image-svg" viewBox="0 0 120 160" xmlns="http://www.w3.org/2000/svg" fill="white">
+            <!-- Head -->
+            <circle cx="60" cy="35" r="22" />
+            <!-- Body / coat -->
+            <path d="M28 80 Q28 65 60 65 Q92 65 92 80 L97 145 Q97 155 87 155 L33 155 Q23 155 23 145 Z"/>
+            <!-- Stethoscope hint -->
+            <path d="M45 90 Q45 105 55 110 Q65 115 70 105 Q75 95 70 88" fill="none" stroke="#8B4A5C" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="70" cy="87" r="4" fill="#8B4A5C"/>
+            <!-- Cross on coat -->
+            <rect x="55" y="120" width="10" height="18" rx="2" fill="#C9A96E" opacity="0.8"/>
+            <rect x="50" y="125" width="20" height="8" rx="2" fill="#C9A96E" opacity="0.8"/>
+          </svg>
+        </div>
+
+        <!-- Years badge -->
+        <div class="sobre-image-badge" aria-label="25 años de experiencia">
+          <span class="badge-num">25+</span>
+          <span class="badge-text">Años de<br/>Experiencia</span>
+        </div>
+      </div>
+
+      <!-- Text content -->
+      <div class="sobre-content">
+        <span class="section-tag">Sobre Nosotros</span>
+        <h2 class="section-title">Cuidado integral<br/>de la mujer</h2>
+        <p class="section-subtitle" style="margin-bottom:20px;">
+          En DASAN Sanidad llevamos más de dos décadas acompañando a las mujeres
+          de Madrid en cada etapa de su vida. Fundada en 1999, nuestra clínica nació
+          con una misión clara: ofrecer atención ginecológica de excelencia en un
+          entorno cálido, íntimo y de plena confianza.
+        </p>
+        <p style="font-size:0.92rem; color:var(--text-mid); line-height:1.8;">
+          Contamos con un equipo de especialistas altamente cualificados, tecnología
+          diagnóstica avanzada y una filosofía centrada en la persona. Cada mujer
+          es única, y nuestro trato también lo es.
+        </p>
+
+        <!-- Doctors -->
+        <div class="sobre-doctors">
+          <div class="doctor-card">
+            <div class="doctor-avatar" aria-hidden="true">SO</div>
+            <div class="doctor-info">
+              <h4>Dra. Silvia Ortega</h4>
+              <p>Especialista en Ginecología y Obstetricia</p>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <div class="doctor-avatar" aria-hidden="true">MP</div>
+            <div class="doctor-info">
+              <h4>Dr. Mario Pérez Blanco</h4>
+              <p>Ginecólogo y Obstetra</p>
+            </div>
+          </div>
+          <div class="doctor-card">
+            <div class="doctor-avatar" aria-hidden="true">JA</div>
+            <div class="doctor-info">
+              <h4>Dr. José Fco. Aguirre Ocaña</h4>
+              <p>Ginecólogo y Obstetra</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trust stats -->
+        <div class="trust-row" aria-label="Estadísticas de confianza">
+          <div class="trust-item">
+            <strong>+1.500</strong>
+            <span>Partos<br/>Atendidos</span>
+          </div>
+          <div class="trust-item">
+            <strong>98%</strong>
+            <span>Pacientes<br/>Satisfechas</span>
+          </div>
+          <div class="trust-item">
+            <strong>4</strong>
+            <span>Especialidades<br/>Médicas</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== SERVICIOS ======================== -->
+<section id="servicios" aria-label="Nuestros servicios">
+  <div class="container">
+    <div class="servicios-header">
+      <span class="section-tag">Nuestros Servicios</span>
+      <h2 class="section-title">Atención especializada<br/>en salud femenina</h2>
+      <p class="section-subtitle">
+        Ofrecemos una amplia gama de servicios ginecológicos y obstétricos con
+        los más altos estándares de calidad médica.
+      </p>
+    </div>
+
+    <div class="servicios-grid">
+
+      <article class="servicio-card">
+        <div class="servicio-icon" aria-hidden="true">🩺</div>
+        <h3>Ginecología General</h3>
+        <p>Revisiones ginecológicas periódicas, citologías, diagnóstico y tratamiento de infecciones y patologías ginecológicas.</p>
+      </article>
+
+      <article class="servicio-card">
+        <div class="servicio-icon" aria-hidden="true">🤰</div>
+        <h3>Control del Embarazo</h3>
+        <p>Seguimiento integral del embarazo desde la primera semana hasta el parto. Monitorización y controles periódicos.</p>
+      </article>
+
+      <article class="servicio-card">
+        <div class="servicio-icon" aria-hidden="true">🔬</div>
+        <h3>Colposcopia</h3>
+        <p>Exploración detallada del cuello uterino para detectar lesiones precancerosas con tecnología de alta precisión.</p>
+      </article>
+
+      <article class="servicio-card">
+        <div class="servicio-icon" aria-hidden="true">📡</div>
+        <h3>Ecografía Ginecológica</h3>
+        <p>Ecografía transvaginal y abdominal para diagnóstico de patologías pélvicas, seguimiento del embarazo y más.</p>
+      </article>
+
+      <article class="servicio-card">
+        <div class="servicio-icon" aria-hidden="true">💊</div>
+        <h3>Planificación Familiar</h3>
+        <p>Asesoramiento personalizado sobre métodos anticonceptivos: DIU, implante, anticonceptivos hormonales y más.</p>
+      </article>
+
+      <article class="servicio-card">
+        <div class="servicio-icon" aria-hidden="true">🌸</div>
+        <h3>Menopausia</h3>
+        <p>Tratamiento y acompañamiento en la etapa de la menopausia, terapia hormonal y manejo de síntomas.</p>
+      </article>
+
+      <article class="servicio-card">
+        <div class="servicio-icon" aria-hidden="true">👶</div>
+        <h3>Preparación al Parto</h3>
+        <p>Clases y asesoramiento para preparar física y emocionalmente el proceso del parto y postparto.</p>
+      </article>
+
+      <article class="servicio-card">
+        <div class="servicio-icon" aria-hidden="true">🧬</div>
+        <h3>Endocrinología</h3>
+        <p>Diagnóstico y tratamiento de trastornos hormonales relacionados con la salud reproductiva femenina.</p>
+      </article>
+
+      <article class="servicio-card">
+        <div class="servicio-icon" aria-hidden="true">🍼</div>
+        <h3>Pediatría</h3>
+        <p>Atención pediátrica y neonatológica para recién nacidos y niños, con especialistas altamente cualificados.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== POR QUÉ NOSOTROS ======================== -->
+<section id="porque" aria-label="Por qué elegirnos">
+  <div class="container">
+    <div class="porque-header">
+      <span class="section-tag">Por qué Elegirnos</span>
+      <h2 class="section-title">La diferencia DASAN</h2>
+      <p class="section-subtitle">
+        Nos comprometemos con tu bienestar a través de cuatro pilares fundamentales
+        que nos distinguen como referente en ginecología en Madrid.
+      </p>
+    </div>
+
+    <div class="porque-grid">
+
+      <div class="porque-card">
+        <span class="porque-icon" aria-hidden="true">❤️</span>
+        <h3>Trato Humano y Cercano</h3>
+        <p>Entendemos que cada mujer es única. Nuestra atención es siempre personalizada, con empatía y respeto.</p>
+      </div>
+
+      <div class="porque-card">
+        <span class="porque-icon" aria-hidden="true">🏆</span>
+        <h3>Más de 25 Años de Experiencia</h3>
+        <p>Desde 1999 acompañamos a mujeres madrileñas con rigor médico y vocación de servicio.</p>
+      </div>
+
+      <div class="porque-card">
+        <span class="porque-icon" aria-hidden="true">🔬</span>
+        <h3>Tecnología Avanzada</h3>
+        <p>Equipamiento de última generación para diagnósticos precisos y tratamientos eficaces.</p>
+      </div>
+
+      <div class="porque-card">
+        <span class="porque-icon" aria-hidden="true">📋</span>
+        <h3>Varios Seguros Médicos</h3>
+        <p>Trabajamos con Caser, FIATC y otros seguros médicos para que puedas acceder sin barreras.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ======================== CONTACTO ======================== -->
+<section id="contacto" aria-label="Horario y contacto">
+  <div class="container">
+    <div class="contacto-header">
+      <span class="section-tag">Horario & Contacto</span>
+      <h2 class="section-title">Estamos aquí para ti</h2>
+      <p class="section-subtitle" style="margin:0 auto;">
+        Visítanos en nuestra clínica en el centro de Madrid o llámanos para pedir cita.
+      </p>
+    </div>
+
+    <div class="contacto-grid">
+
+      <!-- Left: info + hours -->
+      <div class="contacto-info">
+
+        <div class="info-block">
+          <div class="info-icon" aria-hidden="true">📍</div>
+          <div class="info-text">
+            <h4>Dirección</h4>
+            <p>Calle de Fuencarral, 104, 1º dcha.</p>
+            <p>28004 Madrid, España</p>
+            <a href="https://maps.google.com/?q=Calle+Fuencarral+104+Madrid" target="_blank" rel="noopener noreferrer" style="color:var(--gold); font-weight:700; font-size:0.83rem; margin-top:4px;">
+              Ver en Google Maps →
+            </a>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-icon" aria-hidden="true">📞</div>
+          <div class="info-text">
+            <h4>Teléfono</h4>
+            <a href="tel:+34915363507">+34 915 36 35 07</a>
+            <a href="tel:+34914650169" style="margin-top:2px;">+34 914 65 01 69</a>
+          </div>
+        </div>
+
+        <div class="info-block">
+          <div class="info-icon" aria-hidden="true">🌐</div>
+          <div class="info-text">
+            <h4>Web Oficial</h4>
+            <a href="https://dasan-sanidad-sl-ginecologia.negocio.site" target="_blank" rel="noopener noreferrer">
+              dasan-sanidad-sl-ginecologia.negocio.site
+            </a>
+          </div>
+        </div>
+
+        <!-- Hours table -->
+        <table class="hours-table" aria-label="Horario de atención">
+          <caption>Horario de Atención</caption>
+          <tbody>
+            <tr>
+              <td>Lunes <span class="badge-open">Abierto</span></td>
+              <td>11:00 – 14:00 · 16:00 – 19:00</td>
+            </tr>
+            <tr>
+              <td>Martes <span class="badge-open">Abierto</span></td>
+              <td>11:00 – 16:00</td>
+            </tr>
+            <tr>
+              <td>Miércoles <span class="badge-open">Abierto</span></td>
+              <td>11:00 – 16:00</td>
+            </tr>
+            <tr>
+              <td>Jueves <span class="badge-open">Abierto</span></td>
+              <td>11:00 – 16:00</td>
+            </tr>
+            <tr>
+              <td>Viernes</td>
+              <td class="hours-closed">Cerrado</td>
+            </tr>
+            <tr>
+              <td>Sábado</td>
+              <td class="hours-closed">Cerrado</td>
+            </tr>
+            <tr>
+              <td>Domingo</td>
+              <td class="hours-closed">Cerrado</td>
+            </tr>
+          </tbody>
+        </table>
+
+      </div>
+
+      <!-- Right: Map -->
+      <div>
+        <div class="map-wrap">
+          <iframe
+            src="https://maps.google.com/maps?q=40.4282722,-3.701959&z=16&output=embed"
+            width="100%"
+            height="420"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Ubicación DASAN Sanidad Madrid"
+            aria-label="Mapa de ubicación de DASAN Sanidad, Calle Fuencarral 104, Madrid"
+          ></iframe>
+        </div>
+
+        <!-- Extra contact card -->
+        <div style="margin-top:24px; background:var(--cream); border-radius:var(--radius); padding:24px 28px; border:1px solid var(--blush);">
+          <p style="font-family:'Playfair Display',serif; font-size:1rem; color:var(--mauve); margin-bottom:12px; font-style:italic;">
+            ¿Cómo llegar?
+          </p>
+          <p style="font-size:0.87rem; color:var(--text-mid); line-height:1.7;">
+            📍 Metro: <strong>Tribunal</strong> (L1, L10) o <strong>Alonso Martínez</strong> (L4, L5, L10)<br/>
+            🚌 Autobús: Líneas <strong>3, 37, 149</strong><br/>
+            🚗 Parking: Parking Fuencarral (a 200m)
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA Banner -->
+    <div class="cta-banner" role="complementary" aria-label="Llamada a la acción">
+      <div>
+        <h3>¿Lista para tu próxima consulta?</h3>
+        <p>Llámanos y reserva tu cita en menos de 2 minutos. ¡Te esperamos!</p>
+      </div>
+      <a href="tel:+34915363507" class="btn btn-primary" style="white-space:nowrap;">
+        📞 +34 915 36 35 07
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ======================== FOOTER ======================== -->
+<footer id="footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="footer-logo-main">DASAN Sanidad</div>
+        <div class="footer-logo-sub">Ginecología · Obstetricia · Madrid</div>
+        <p>
+          Especialistas en salud de la mujer en el corazón de Madrid desde 1999.
+          Atención integral, personalizada y de excelencia para cada mujer en cada etapa de su vida.
+        </p>
+      </div>
+
+      <!-- Quick links -->
+      <div class="footer-col">
+        <h5>Navegación</h5>
+        <ul>
+          <li><a href="#sobre">Sobre Nosotros</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#porque">Por qué Elegirnos</a></li>
+          <li><a href="#contacto">Horario</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-col">
+        <h5>Contacto</h5>
+
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon">📍</span>
+          <span>C/ Fuencarral, 104, 1º dcha.<br/>28004 Madrid</span>
+        </div>
+
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon">📞</span>
+          <a href="tel:+34915363507">+34 915 36 35 07</a>
+        </div>
+
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon">📞</span>
+          <a href="tel:+34914650169">+34 914 65 01 69</a>
+        </div>
+
+        <div class="footer-contact-item">
+          <span class="footer-contact-icon">🕐</span>
+          <span>Lun–Jue: 11:00–16:00<br/>Lun tarde: 16:00–19:00</span>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom bar -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 DASAN Sanidad S.L. · Todos los derechos reservados</p>
+      <p>Hecho con ❤️ para la salud de la mujer · <a href="#hero">Volver arriba ↑</a></p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- ======================== SCRIPTS ======================== -->
+<script src="script.js"></script>
+</body>
+</html>
